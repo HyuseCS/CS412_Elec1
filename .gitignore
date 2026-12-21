@@ -7,3 +7,10 @@ venv/
 .stratum/worker
 .stratum/models.json
 graphify-out/
+.stratum/advisor/
+.stratum/approve/
+.stratum/autonomous/
+.hallmark/
+.stratum/st-grant.json
+.stratum/typed/
+.stratum/st-gates.json
